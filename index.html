@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XML Movie DB — Hotstar Style (Carousel)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">My<span>Stream</span></div>
+    <nav class="nav">
+      <input id="search" placeholder="Search movies, cast, genres..." />
+      <select id="languageFilter">
+        <option value="All">All Languages</option>
+      </select>
+      <select id="genreFilter">
+        <option value="All">All Genres</option>
+      </select>
+      <select id="sortSelect">
+        <option value="default">Sort</option>
+        <option value="ratingDesc">Rating ↓</option>
+        <option value="ratingAsc">Rating ↑</option>
+        <option value="yearDesc">Year ↓</option>
+        <option value="yearAsc">Year ↑</option>
+        <option value="titleAsc">Title A→Z</option>
+        <option value="titleDesc">Title Z→A</option>
+      </select>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button id="listTabBtn" class="primary">My Lists</button>
+      <button id="loginBtn" class="primary">Login</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 id="heroTitle">Featured</h1>
+        <p id="heroSynopsis">Hover a movie to preview, click to open details and trailer.</p>
+        <div class="hero-actions">
+          <button id="playHero" class="primary">Play Trailer</button>
+          <button id="detailsHero">View Details</button>
+        </div>
+      </div>
+      <div class="hero-image" id="heroImage"></div>
+    </section>
+
+    <section class="tabs">
+      <button class="tab active" data-tab="browse">Browse</button>
+      <button class="tab" data-tab="watchlist">Watchlist</button>
+      <button class="tab" data-tab="favourites">Favourites</button>
+    </section>
+
+    <section id="contentArea">
+      <!-- Carousels will be injected here -->
+    </section>
+
+    <footer class="footer">
+      <div>© MyStream — XML Movie DB demo · Run on Live Server</div>
+    </footer>
+  </main>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal" aria-hidden="true">
+    <div class="modal-card">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label>Email <input type="email" id="email" required /></label>
+        <label>Password <input type="password" id="password" required /></label>
+        <div class="modal-actions">
+          <button type="submit" class="primary">Sign In</button>
+          <button type="button" id="closeLogin">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Movie Detail Modal -->
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-card wide">
+      <button class="close" id="closeDetail">✕</button>
+      <div class="detail-inner">
+        <div class="detail-left">
+          <img id="detailPoster" src="" alt="poster" />
+        </div>
+        <div class="detail-right">
+          <h2 id="detailTitle">Title</h2>
+          <p class="meta" id="detailMeta"></p>
+          <p id="detailSynopsis"></p>
+          <p><strong>Cast:</strong> <span id="detailCast"></span></p>
+          <div class="detail-actions">
+            <button id="playTrailer" class="primary">Play Trailer</button>
+            <button id="closeDetail2">Close</button>
+          </div>
+          <div id="trailerContainer" class="trailer-container" hidden>
+            <iframe id="trailerIframe" width="100%" height="420" src="" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- lightweight toast for messages -->
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+</body>
+</html>

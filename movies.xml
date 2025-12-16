@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movies>
+  <!-- 30 movies with poster thumbnails using YouTube thumbnails where possible -->
+  <movie id="m1">
+    <title>Inception</title><year>2010</year><language>English</language><genres>Sci-Fi,Thriller</genres><rating>8.8</rating>
+    <poster>https://img.youtube.com/vi/8hP9D6kZseM/hqdefault.jpg</poster><trailerId>8hP9D6kZseM</trailerId>
+    <synopsis>A thief who steals corporate secrets through dream-sharing tech is given the task of planting an idea into a CEO's mind.</synopsis><cast>Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page</cast>
+  </movie>
+
+  <movie id="m2">
+    <title>Interstellar</title><year>2014</year><language>English</language><genres>Adventure,Sci-Fi</genres><rating>8.6</rating>
+    <poster>https://img.youtube.com/vi/zSWdZVtXT7E/hqdefault.jpg</poster><trailerId>zSWdZVtXT7E</trailerId>
+    <synopsis>A team of explorers travel through a wormhole in space to ensure humanity's survival.</synopsis><cast>Matthew McConaughey, Anne Hathaway</cast>
+  </movie>
+
+  <movie id="m3">
+    <title>The Dark Knight</title><year>2008</year><language>English</language><genres>Action,Crime,Drama</genres><rating>9.0</rating>
+    <poster>https://img.youtube.com/vi/EXeTwQWrcwY/hqdefault.jpg</poster><trailerId>EXeTwQWrcwY</trailerId>
+    <synopsis>When the Joker emerges he wreaks havoc on Gotham; Batman must stop him.</synopsis><cast>Christian Bale, Heath Ledger</cast>
+  </movie>
+
+  <movie id="m4">
+    <title>Avengers: Endgame</title><year>2019</year><language>English</language><genres>Action,Adventure,Sci-Fi</genres><rating>8.4</rating>
+    <poster>https://img.youtube.com/vi/TcMBFSGVi1c/hqdefault.jpg</poster><trailerId>TcMBFSGVi1c</trailerId>
+    <synopsis>After Infinity War, the Avengers assemble once more to reverse Thanos' actions.</synopsis><cast>Robert Downey Jr., Chris Evans</cast>
+  </movie>
+
+  <movie id="m5">
+    <title>KGF Chapter 1</title><year>2018</year><language>Kannada</language><genres>Action,Drama</genres><rating>8.2</rating>
+    <poster>https://img.youtube.com/vi/pbdR5aTQ6Rk/hqdefault.jpg</poster><trailerId>pbdR5aTQ6Rk</trailerId>
+    <synopsis>The rise of Rocky in the Kolar Gold Fields as he becomes a famed gangster.</synopsis><cast>Yash, Srinidhi Shetty</cast>
+  </movie>
+
+  <movie id="m6">
+    <title>Baahubali: The Beginning</title><year>2015</year><language>Telugu</language><genres>Action,Drama,Fantasy</genres><rating>8.0</rating>
+    <poster>https://img.youtube.com/vi/2U4D3ob2jvM/hqdefault.jpg</poster><trailerId>2U4D3ob2jvM</trailerId>
+    <synopsis>An epic tale of a young man's quest to learn the truth about his heritage.</synopsis><cast>Prabhas, Rana Daggubati</cast>
+  </movie>
+
+  <movie id="m7">
+    <title>Pushpa: The Rise</title><year>2021</year><language>Telugu</language><genres>Action,Drama</genres><rating>8.0</rating>
+    <poster>https://img.youtube.com/vi/0qV6JvLz2rM/hqdefault.jpg</poster><trailerId>0qV6JvLz2rM</trailerId>
+    <synopsis>A coolie rises through the ranks of a smuggling syndicate and faces a powerful enemy.</synopsis><cast>Allu Arjun, Rashmika Mandanna</cast>
+  </movie>
+
+  <movie id="m8">
+    <title>Drishyam 2</title><year>2022</year><language>Hindi</language><genres>Crime,Thriller</genres><rating>8.4</rating>
+    <poster>https://img.youtube.com/vi/eC3abb1w5d8/hqdefault.jpg</poster><trailerId>eC3abb1w5d8</trailerId>
+    <synopsis>Vijay Salgaonkar faces a new police investigation that threatens his family.</synopsis><cast>Ajay Devgn, Tabu</cast>
+  </movie>
+
+  <movie id="m9">
+    <title>3 Idiots</title><year>2009</year><language>Hindi</language><genres>Comedy,Drama</genres><rating>8.4</rating>
+    <poster>https://img.youtube.com/vi/vH0LJ7H8yBY/hqdefault.jpg</poster><trailerId>vH0LJ7H8yBY</trailerId>
+    <synopsis>The story of three engineering students and their pursuit of happiness.</synopsis><cast>Aamir Khan, R. Madhavan</cast>
+  </movie>
+
+  <movie id="m10">
+    <title>Taare Zameen Par</title><year>2007</year><language>Hindi</language><genres>Drama,Family</genres><rating>8.4</rating>
+    <poster>https://img.youtube.com/vi/9unejV0I4Q0/hqdefault.jpg</poster><trailerId>9unejV0I4Q0</trailerId>
+    <synopsis>A dyslexic child struggles until a caring art teacher recognizes his talent.</synopsis><cast>Aamir Khan, Darsheel Safary</cast>
+  </movie>
+
+  <movie id="m11">
+    <title>Super Deluxe</title><year>2019</year><language>Tamil</language><genres>Drama,Dark Comedy</genres><rating>8.0</rating>
+    <poster>https://img.youtube.com/vi/rXo8_1v7Xpg/hqdefault.jpg</poster><trailerId>rXo8_1v7Xpg</trailerId>
+    <synopsis>Several seemingly unrelated stories intersect unexpectedly in this darkly comic drama.</synopsis><cast>Vijay Sethupathi, Fahadh Faasil</cast>
+  </movie>
+
+  <movie id="m12">
+    <title>Article 15</title><year>2019</year><language>Hindi</language><genres>Crime,Drama</genres><rating>8.2</rating>
+    <poster>https://img.youtube.com/vi/UGg4BzH6CFo/hqdefault.jpg</poster><trailerId>UGg4BzH6CFo</trailerId>
+    <synopsis>A police officer investigates caste-based crimes in rural India.</synopsis><cast>Ayushmann Khurrana</cast>
+  </movie>
+
+  <movie id="m13">
+    <title>Ala Vaikunthapurramuloo</title><year>2020</year><language>Telugu</language><genres>Action,Family</genres><rating>7.8</rating>
+    <poster>https://img.youtube.com/vi/W6KQy7M6B2I/hqdefault.jpg</poster><trailerId>W6KQy7M6B2I</trailerId>
+    <synopsis>A young man discovers his true family and must fight for love and honor.</synopsis><cast>Allu Arjun, Pooja Hegde</cast>
+  </movie>
+
+  <movie id="m14">
+    <title>Queen</title><year>2014</year><language>Hindi</language><genres>Comedy,Drama</genres><rating>8.2</rating>
+    <poster>https://img.youtube.com/vi/c4DAnQ6DtF8/hqdefault.jpg</poster><trailerId>c4DAnQ6DtF8</trailerId>
+    <synopsis>A young woman embarks on a solo honeymoon trip and discovers herself.</synopsis><cast>Kangana Ranaut</cast>
+  </movie>
+
+  <movie id="m15">
+    <title>Black Panther</title><year>2018</year><language>English</language><genres>Action,Adventure,Sci-Fi</genres><rating>7.3</rating>
+    <poster>https://img.youtube.com/vi/xjDjIWPwcPU/hqdefault.jpg</poster><trailerId>xjDjIWPwcPU</trailerId>
+    <synopsis>T'Challa returns home as king of Wakanda but faces a challenger to his throne.</synopsis><cast>Chadwick Boseman, Michael B. Jordan</cast>
+  </movie>
+
+  <movie id="m16">
+    <title>Jai Bhim</title><year>2021</year><language>Tamil</language><genres>Crime,Drama</genres><rating>8.6</rating>
+    <poster>https://img.youtube.com/vi/G6q9nDgM-3k/hqdefault.jpg</poster><trailerId>G6q9nDgM-3k</trailerId>
+    <synopsis>A lawyer fights for justice for a wrongfully accused tribal man.</synopsis><cast>Suriya</cast>
+  </movie>
+
+  <movie id="m17">
+    <title>Dracula Untold</title><year>2014</year><language>English</language><genres>Action,Fantasy,Horror</genres><rating>6.3</rating>
+    <poster>https://img.youtube.com/vi/j3AilPRQGQ0/hqdefault.jpg</poster><trailerId>j3AilPRQGQ0</trailerId>
+    <synopsis>A warrior becomes a creature of the night to protect his family.</synopsis><cast>Luke Evans</cast>
+  </movie>
+
+  <movie id="m18">
+    <title>Super 30</title><year>2019</year><language>Hindi</language><genres>Biography,Drama</genres><rating>8.0</rating>
+    <poster>https://img.youtube.com/vi/r2w15z-GcTs/hqdefault.jpg</poster><trailerId>r2w15z-GcTs</trailerId>
+    <synopsis>The life story of Anand Kumar, who coaches underprivileged students for IIT exams.</synopsis><cast>Hrithik Roshan</cast>
+  </movie>
+
+  <movie id="m19">
+    <title>Arjun Reddy</title><year>2017</year><language>Telugu</language><genres>Drama,Romance</genres><rating>8.1</rating>
+    <poster>https://img.youtube.com/vi/c39rO3q5D3U/hqdefault.jpg</poster><trailerId>c39rO3q5D3U</trailerId>
+    <synopsis>A brilliant but troubled medical student spirals into self-destruction after heartbreak.</synopsis><cast>Vijay Deverakonda</cast>
+  </movie>
+
+  <movie id="m20">
+    <title>The Shawshank Redemption</title><year>1994</year><language>English</language><genres>Drama,Crime</genres><rating>9.3</rating>
+    <poster>https://img.youtube.com/vi/6hB3S9bIaco/hqdefault.jpg</poster><trailerId>6hB3S9bIaco</trailerId>
+    <synopsis>Two imprisoned men bond and find solace and eventual redemption through acts of decency.</synopsis><cast>Tim Robbins, Morgan Freeman</cast>
+  </movie>
+
+  <movie id="m21">
+    <title>Gulmohar</title><year>2023</year><language>Hindi</language><genres>Drama,Family</genres><rating>7.7</rating>
+    <poster>https://picsum.photos/seed/gulmohar/300/450</poster><trailerId></trailerId>
+    <synopsis>A family gathers in their ancestral home for one last time as demolition nears.</synopsis><cast>Sharmila Tagore, Manoj Bajpayee</cast>
+  </movie>
+
+  <movie id="m22">
+    <title>Apurva</title><year>2023</year><language>Hindi</language><genres>Thriller,Survival</genres><rating>6.5</rating>
+    <poster>https://picsum.photos/seed/apurva/300/450</poster><trailerId></trailerId>
+    <synopsis>A woman abducted on a bus must fight for survival against overwhelming odds.</synopsis><cast>Tara Sutaria</cast>
+  </movie>
+
+  <movie id="m23">
+    <title>Khuda Haafiz</title><year>2020</year><language>Hindi</language><genres>Action,Thriller</genres><rating>7.0</rating>
+    <poster>https://img.youtube.com/vi/4pN2p1mQe9U/hqdefault.jpg</poster><trailerId>4pN2p1mQe9U</trailerId>
+    <synopsis>A man fights to rescue his wife from human traffickers abroad.</synopsis><cast>Vidyut Jammwal</cast>
+  </movie>
+
+  <movie id="m24">
+    <title>Sweet Dreams</title><year>2025</year><language>Hindi</language><genres>Romance,Drama</genres><rating>6.3</rating>
+    <poster>https://picsum.photos/seed/sweetdreams/300/450</poster><trailerId></trailerId>
+    <synopsis>A surreal love story blending reality and dreams.</synopsis><cast>Mithila Palkar</cast>
+  </movie>
+
+  <movie id="m25">
+    <title>Bloody Ishq</title><year>2024</year><language>Hindi</language><genres>Horror,Thriller</genres><rating>5.8</rating>
+    <poster>https://picsum.photos/seed/bloodyishq/300/450</poster><trailerId></trailerId>
+    <synopsis>A couple on a Scottish island uncover dark supernatural secrets.</synopsis><cast>Avika Gor, Vardhan Puri</cast>
+  </movie>
+
+  <movie id="m26">
+    <title>Bahubali 2: The Conclusion</title><year>2017</year><language>Telugu</language><genres>Action,Drama,Fantasy</genres><rating>8.2</rating>
+    <poster>https://img.youtube.com/vi/2qOO2w1T7bI/hqdefault.jpg</poster><trailerId>2qOO2w1T7bI</trailerId>
+    <synopsis>The epic conclusion to the Baahubali saga.</synopsis><cast>Prabhas, Anushka Shetty</cast>
+  </movie>
+
+  <movie id="m27">
+    <title>Master</title><year>2021</year><language>Tamil</language><genres>Action,Thriller</genres><rating>7.8</rating>
+    <poster>https://img.youtube.com/vi/oa8h3Jq2gT8/hqdefault.jpg</poster><trailerId>oa8h3Jq2gT8</trailerId>
+    <synopsis>A professor is sent to a juvenile school where he clashes with a gangster who uses teens for crime.</synopsis><cast>Vijay, Vijay Sethupathi</cast>
+  </movie>
+
+  <movie id="m28">
+    <title>RRR</title><year>2022</year><language>Telugu</language><genres>Action,Drama,Period</genres><rating>8.0</rating>
+    <poster>https://img.youtube.com/vi/f_vbAtFSEc0/hqdefault.jpg</poster><trailerId>f_vbAtFSEc0</trailerId>
+    <synopsis>A fictional tale about two revolutionaries in pre-independence India.</synopsis><cast>NTR Jr., Ram Charan</cast>
+  </movie>
+
+  <movie id="m29">
+    <title>The Lion King (2019)</title><year>2019</year><language>English</language><genres>Animation,Adventure,Drama</genres><rating>6.9</rating>
+    <poster>https://img.youtube.com/vi/7TavVZMewpY/hqdefault.jpg</poster><trailerId>7TavVZMewpY</trailerId>
+    <synopsis>Simba, a young lion prince, flees his kingdom after the murder of his father.</synopsis><cast>Donald Glover, Beyoncé</cast>
+  </movie>
+
+  <movie id="m30">
+    <title>The Fault in Our Stars</title><year>2014</year><language>English</language><genres>Romance,Drama</genres><rating>7.7</rating>
+    <poster>https://img.youtube.com/vi/9ItBvH5J6ss/hqdefault.jpg</poster><trailerId>9ItBvH5J6ss</trailerId>
+    <synopsis>Two teenage cancer patients begin a life-affirming journey to visit an author in Amsterdam.</synopsis><cast>Shailene Woodley, Ansel Elgort</cast>
+  </movie>
+</movies>
